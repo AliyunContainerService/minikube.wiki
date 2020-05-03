@@ -1,4 +1,4 @@
-<img src="https://yqfile.alicdn.com/88b938c0f8019db07d88be25b698f4139dd48a51.png" width="200">
+![](https://yqfile.alicdn.com/88b938c0f8019db07d88be25b698f4139dd48a51.png)
 
 为了方便大家开发和体验Kubernetes，社区提供了可以在本地部署的[Minikube](https://github.com/kubernetes/minikube)。由于网络访问原因，很多朋友无法直接使用minikube进行实验。在最新的Minikube中，已经提供了配置化的方式，可以帮助大家利用阿里云的镜像地址来获取所需Docker镜像和配置。
 
