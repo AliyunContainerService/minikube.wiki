@@ -1,4 +1,4 @@
-![](https://yqfile.alicdn.com/88b938c0f8019db07d88be25b698f4139dd48a51.png)
+![logo](https://yqfile.alicdn.com/88b938c0f8019db07d88be25b698f4139dd48a51.png)
 
 为了方便大家开发和体验Kubernetes，社区提供了可以在本地部署的[Minikube](https://github.com/kubernetes/minikube)。由于网络访问原因，很多朋友无法直接使用minikube进行实验。在最新的Minikube中，已经提供了配置化的方式，可以帮助大家利用阿里云的镜像地址来获取所需Docker镜像和配置。
 
@@ -82,7 +82,7 @@ minikube start --image-mirror-country cn \
 minikube dashboard
 ```
 
-![image](https://yqfile.alicdn.com/45690620c348d7be4a804880e3b7046f19e74c29.png)
+![image](![](https://yqfile.alicdn.com/45690620c348d7be4a804880e3b7046f19e74c29.png))
 
 
 对于使用Hyper-V环境的用户，首先应该打开Hyper-V管理器创建一个外部虚拟交换机，
