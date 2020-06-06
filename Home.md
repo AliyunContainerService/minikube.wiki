@@ -62,7 +62,7 @@ minikube start
 * ```--driver=***``` 从1.5.0版本开始，Minikube缺省使用本地最好的驱动来创建Kubernetes本地环境，测试过的版本 ```docker```, ```kvm```
 * ```--image-mirror-country cn``` 将缺省利用 registry.cn-hangzhou.aliyuncs.com/google_containers 作为安装Kubernetes的容器镜像仓库 （阿里云版本可选）
 * ```--iso-url=***``` 利用阿里云的镜像地址下载相应的 .iso 文件 （阿里云版本可选）
-* ```--registry-mirror=为了拉取Docker Hub镜像，需要为 Docker daemon 配置镜像加速，参考[阿里云镜像服务](https://cr.console.aliyun.com/cn-hangzhou/instances/mirrors)，比如
+* ```--registry-mirror=***```为了拉取Docker Hub镜像，需要为 Docker daemon 配置镜像加速，参考[阿里云镜像服务](https://cr.console.aliyun.com/cn-hangzhou/instances/mirrors)
 * ```--cpus=2```: 为minikube虚拟机分配CPU核数
 * ```--memory=2048mb```: 为minikube虚拟机分配内存数
 * ```--kubernetes-version=***```: minikube 虚拟机将使用的 kubernetes 版本
