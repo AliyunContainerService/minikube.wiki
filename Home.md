@@ -4,7 +4,7 @@
 
 注：
 
-*  本文已更新到 Minikube v1.9.2/Kubernetes v1.18+
+*  本文已更新到 Minikube v1.11.0/Kubernetes v1.18+
 *  如需更新minikube，需要更新 minikube 安装包
       * ```minikube delete``` 删除现有虚机，删除 ```~/.minikube``` 目录缓存的文件
       * 重新创建 minikube 环境
@@ -21,8 +21,8 @@ Minikube在不同操作系统上支持不同的驱动
 * macOS
   * [xhyve driver](https://github.com/kubernetes/minikube/blob/master/docs/drivers.md#xhyve-driver) 缺省驱动, [VirtualBox](https://www.virtualbox.org/wiki/Downloads) 或 [VMware Fusion](https://www.vmware.com/products/fusion)
 * Linux
-  * [VirtualBox](https://www.virtualbox.org/wiki/Downloads) 或 [KVM](https://github.com/kubernetes/minikube/blob/master/docs/drivers.md#kvm-driver)
-  * **NOTE:** Minikube 也支持 `--vm-driver=none` 选项来在本机运行 Kubernetes 组件，这时候需要本机安装了 Docker。此外 none 驱动会运行一个不安全的API Server，会导致安全隐患，不建议在个人工作环境安装。
+  * [VirtualBox](https://www.virtualbox.org/wiki/Downloads) 或 [KVM2](https://minikube.sigs.k8s.io/docs/drivers/kvm2/)
+  * [Docker](https://minikube.sigs.k8s.io/docs/drivers/docker/)
 * Windows
   * [VirtualBox](https://www.virtualbox.org/wiki/Downloads) 或 [Hyper-V](https://github.com/kubernetes/minikube/blob/master/docs/drivers.md#hyperV-driver) - 请参考下文
 
@@ -34,47 +34,56 @@ Minikube在不同操作系统上支持不同的驱动
 
 #### 安装Minikube
 
-您可以参考 https://minikube.sigs.k8s.io/docs/start/ 安装配置
+您可以参考 https://minikube.sigs.k8s.io/docs/start/ 安装配置，下面提供了阿里云团队构建的版本
 
 **Mac OSX**
 
 ```
-curl -Lo minikube https://github.com/kubernetes/minikube/releases/download/v1.9.2/minikube-darwin-amd64 && chmod +x minikube && sudo mv minikube /usr/local/bin/
+curl -Lo minikube https://kubernetes.oss-cn-hangzhou.aliyuncs.com/minikube/releases/v1.11.0/minikube-darwin-amd64 && chmod +x minikube && sudo mv minikube /usr/local/bin/
 ```
 
 **Linux**
 
 ```
-curl -Lo minikube https://github.com/kubernetes/minikube/releases/download/v1.9.2/minikube-linux-amd64 && chmod +x minikube && sudo mv minikube /usr/local/bin/
+curl -Lo minikube https://kubernetes.oss-cn-hangzhou.aliyuncs.com/minikube/releases/download/v1.11.0/minikube-linux-amd64 && chmod +x minikube && sudo mv minikube /usr/local/bin/
 ```
 
 **Windows**
 
-下载 [minikube-windows-amd64.exe](https://github.com/kubernetes/minikube/releases/download/v1.9.2/minikube-windows-amd64.exe) 文件，并重命名为 `minikube.exe`
+下载 [minikube-windows-amd64.exe](https://kubernetes.oss-cn-hangzhou.aliyuncs.com/minikube/releases/download/v1.11.0/minikube-windows-amd64.exe) 文件，并重命名为 `minikube.exe`
 
 ### 启动
 
-从1.5.0版本开始，Minikube缺省使用本地最好的驱动来创建Kubernetes本地环境
 ```
 minikube start
 ```
 
 为了访问海外的资源，阿里云提供了一系列基础设施，请按照如下参数进行配置。其中常见参数
-* ```--image-mirror-country cn``` 将缺省利用 registry.cn-hangzhou.aliyuncs.com/google_containers 作为安装Kubernetes的容器镜像仓库，
-* ```--iso-url=***``` 利用阿里云的镜像地址下载相应的 .iso 文件
+* ```--driver=***``` 从1.5.0版本开始，Minikube缺省使用本地最好的驱动来创建Kubernetes本地环境，测试过的版本 ```docker```, ```kvm```
+* ```--image-mirror-country cn``` 将缺省利用 registry.cn-hangzhou.aliyuncs.com/google_containers 作为安装Kubernetes的容器镜像仓库 （阿里云版本可选）
+* ```--iso-url=***``` 利用阿里云的镜像地址下载相应的 .iso 文件 （阿里云版本可选）
 * ```--registry-mirror=为了拉取Docker Hub镜像，需要为 Docker daemon 配置镜像加速，参考[阿里云镜像服务](https://cr.console.aliyun.com/cn-hangzhou/instances/mirrors)，比如
 * ```--cpus=2```: 为minikube虚拟机分配CPU核数
-* ```--memory=2000mb```: 为minikube虚拟机分配内存数
+* ```--memory=2048mb```: 为minikube虚拟机分配内存数
 * ```--kubernetes-version=***```: minikube 虚拟机将使用的 kubernetes 版本
 
-安装minikube缺省支持的Kubernetes版本
+安装minikube，缺省驱动
 
 ```
-minikube start --image-mirror-country cn \
-    --iso-url=https://kubernetes.oss-cn-hangzhou.aliyuncs.com/minikube/iso/minikube-v1.9.0.iso \
-    --registry-mirror=https://xxxxxx.mirror.aliyuncs.com
+minikube start --cpus=4 --memory=4096mb
 ```
 
+安装minikube，Docker驱动
+
+```
+minikube start --driver=docker
+```
+
+安装minikube，KVM2驱动
+
+```
+minikube start --driver=kvm2
+```
 
 打开Kubernetes控制台
 
