@@ -45,12 +45,12 @@ curl -Lo minikube https://kubernetes.oss-cn-hangzhou.aliyuncs.com/minikube/relea
 **Linux**
 
 ```
-curl -Lo minikube https://kubernetes.oss-cn-hangzhou.aliyuncs.com/minikube/releases/download/v1.11.0/minikube-linux-amd64 && chmod +x minikube && sudo mv minikube /usr/local/bin/
+curl -Lo minikube https://kubernetes.oss-cn-hangzhou.aliyuncs.com/minikube/releases/v1.11.0/minikube-linux-amd64 && chmod +x minikube && sudo mv minikube /usr/local/bin/
 ```
 
 **Windows**
 
-下载 [minikube-windows-amd64.exe](https://kubernetes.oss-cn-hangzhou.aliyuncs.com/minikube/releases/download/v1.11.0/minikube-windows-amd64.exe) 文件，并重命名为 `minikube.exe`
+下载 [minikube-windows-amd64.exe](https://kubernetes.oss-cn-hangzhou.aliyuncs.com/minikube/releases/v1.11.0/minikube-windows-amd64.exe) 文件，并重命名为 `minikube.exe`
 
 ### 启动
 
