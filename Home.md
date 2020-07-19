@@ -1,14 +1,15 @@
-![logo](https://yqfile.alicdn.com/88b938c0f8019db07d88be25b698f4139dd48a51.png)
+![minikube.jpg](https://ucc.alicdn.com/pic/developer-ecology/3923c02976574632b9293a7df64ae055.jpg)
+
 
 为了方便大家开发和体验Kubernetes，社区提供了可以在本地部署的[Minikube](https://github.com/kubernetes/minikube)。由于网络访问原因，很多朋友无法直接使用minikube进行实验。在最新的Minikube中，已经提供了配置化的方式，可以帮助大家利用阿里云的镜像地址来获取所需Docker镜像和配置。
 
 注：
 
-*  本文已更新到 Minikube v1.12.1/Kubernetes v1.18+
+*  本文已更新到 Minikube v1.12.0/Kubernetes v1.18+
 *  如需更新minikube，需要更新 minikube 安装包
       * ```minikube delete``` 删除现有虚机，删除 ```~/.minikube``` 目录缓存的文件
       * 重新创建 minikube 环境
-*  Docker Desktop 也为Mac/Windows用户提供了Kubernetes开发环境的支持 https://yq.aliyun.com/articles/672675 ，大家也可以试用
+*  Docker Desktop 也为Mac/Windows用户提供了Kubernetes开发环境的支持 https://yq.aliyun.com/articles/672675，大家也可以试用
 
 ### 配置
 
@@ -36,6 +37,7 @@ Minikube在不同操作系统上支持不同的驱动
 
 您可以参考 https://minikube.sigs.k8s.io/docs/start/ 安装配置，下面提供了阿里云团队构建的版本
 
+注：有问题和需求请到 Github 提 issue，https://github.com/AliyunContainerService/minikube/issues
 **Mac OSX**
 
 ```
