@@ -93,7 +93,7 @@ minikube start --driver=kvm2
 minikube dashboard
 ```
 
-![image](![](https://yqfile.alicdn.com/45690620c348d7be4a804880e3b7046f19e74c29.png))
+![image](https://yqfile.alicdn.com/45690620c348d7be4a804880e3b7046f19e74c29.png)
 
 
 对于使用Hyper-V环境的用户，首先应该打开Hyper-V管理器创建一个外部虚拟交换机，
