@@ -120,7 +120,7 @@ minikube dashboard
 ## 使用Minikube
 
 Minikube利用本地虚拟机环境部署Kubernetes，其基本架构如下图所示。
-[![4](https://yqfile.alicdn.com/c03a43e0731ca579d1844fb44269fd2fd257bfb3.jpeg)](javascript:;)
+![image](https://yqfile.alicdn.com/c03a43e0731ca579d1844fb44269fd2fd257bfb3.jpeg)
 
 用户使用Minikube CLI管理虚拟机上的Kubernetes环境，比如：启动，停止，删除，获取状态等。一旦Minikube虚拟机启动，用户就可以使用熟悉的Kubectl CLI在Kubernetes集群上执行操作。
 
