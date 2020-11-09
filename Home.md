@@ -5,7 +5,7 @@
 
 注：
 
-*  本文已更新到 Minikube v1.13.0/Kubernetes v1.19+
+*  本文已更新到 Minikube v1.14.2/Kubernetes v1.19+
 *  如需更新minikube，需要更新 minikube 安装包
       * ```minikube delete``` 删除现有虚机，删除 ```~/.minikube``` 目录缓存的文件
       * 重新创建 minikube 环境
@@ -15,7 +15,7 @@
 
 #### 先决条件
 
-* 安装 [kubectl](https://kubernetes.io/docs/tasks/kubectl/install/)
+安装 [kubectl](https://kubernetes.io/docs/tasks/kubectl/install/)
 
 Minikube在不同操作系统上支持不同的驱动
 
@@ -38,21 +38,22 @@ Minikube在不同操作系统上支持不同的驱动
 您可以参考 https://minikube.sigs.k8s.io/docs/start/ 安装配置，下面提供了阿里云团队构建的版本
 
 注：有问题和需求请到 Github 提 issue，https://github.com/AliyunContainerService/minikube/issues
+
 **Mac OSX**
 
 ```
-curl -Lo minikube https://kubernetes.oss-cn-hangzhou.aliyuncs.com/minikube/releases/v1.13.0/minikube-darwin-amd64 && chmod +x minikube && sudo mv minikube /usr/local/bin/
+curl -Lo minikube https://kubernetes.oss-cn-hangzhou.aliyuncs.com/minikube/releases/v1.14.2/minikube-darwin-amd64 && chmod +x minikube && sudo mv minikube /usr/local/bin/
 ```
 
 **Linux**
 
 ```
-curl -Lo minikube https://kubernetes.oss-cn-hangzhou.aliyuncs.com/minikube/releases/v1.13.0/minikube-linux-amd64 && chmod +x minikube && sudo mv minikube /usr/local/bin/
+curl -Lo minikube https://kubernetes.oss-cn-hangzhou.aliyuncs.com/minikube/releases/v1.14.2/minikube-linux-amd64 && chmod +x minikube && sudo mv minikube /usr/local/bin/
 ```
 
 **Windows**
 
-下载 [minikube-windows-amd64.exe](https://kubernetes.oss-cn-hangzhou.aliyuncs.com/minikube/releases/v1.13.0/minikube-windows-amd64.exe) 文件，并重命名为 `minikube.exe`
+下载 [minikube-windows-amd64.exe](https://kubernetes.oss-cn-hangzhou.aliyuncs.com/minikube/releases/v1.14.2/minikube-windows-amd64.exe) 文件，并重命名为 `minikube.exe`
 
 ### 启动
 
