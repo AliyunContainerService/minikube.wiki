@@ -9,7 +9,7 @@
 *  如需更新minikube，需要更新 minikube 安装包
       * ```minikube delete``` 删除现有虚机，删除 ```~/.minikube``` 目录缓存的文件
       * 重新创建 minikube 环境
-*  Docker Desktop 也为Mac/Windows用户提供了Kubernetes开发环境的支持 https://yq.aliyun.com/articles/672675，大家也可以试用
+*  Docker Desktop 也为Mac/Windows用户提供了Kubernetes开发环境的支持 https://yq.aliyun.com/articles/672675 ，大家也可以试用
 
 ### 配置
 
