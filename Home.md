@@ -46,7 +46,7 @@ Minikube在不同操作系统上支持不同的驱动
 如下命令将自动使用阿里云服务来支持minikube的环境配置
 
 ```
-minikube start --image-mirror-country='cn'
+minikube start --image-mirror-country=cn
 ```
 
 minikube 提供了非常多的配置参数， 
